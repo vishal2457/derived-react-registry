@@ -15,7 +15,7 @@ domain blocks for CRUD, authentication, roles, and permissions.
 
 ```bash
 npx derived-cli@latest init react-vite-base \
-  --registry vishal2457/derived-react-registry#v1.0.0 \
+  --registry vishal2457/derived-react-registry#v1.0.1 \
   --cwd ./my-react-app \
   --yes
 ```
@@ -24,7 +24,7 @@ npx derived-cli@latest init react-vite-base \
 
 ```bash
 npx derived-cli@latest add react-crud react-permissions \
-  --registry vishal2457/derived-react-registry#v1.0.0 \
+  --registry vishal2457/derived-react-registry#v1.0.1 \
   --cwd ./my-react-app \
   --yes
 ```
@@ -33,7 +33,7 @@ The CRUD block generates a `Task` domain by default. Pass
 `--data-file ./entity.json` when installing `react-crud` alone to customize it.
 
 Use `vishal2457/derived-react-registry` without the tag to track the default
-branch. Pin `#v1.0.0` for reproducible installs.
+branch. Pin `#v1.0.1` for reproducible installs.
 
 ## Verify the registry
 

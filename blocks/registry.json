@@ -2,6 +2,7 @@
   "items": [
     {
       "name": "react-crud",
+      "x-derived-dialect": "derived",
       "type": "registry:block",
       "title": "React CRUD Domain",
       "description": "Generate typed CRUD API functions, TanStack Query hooks, and a raw management component.",
@@ -27,6 +28,7 @@
     },
     {
       "name": "react-auth",
+      "x-derived-dialect": "derived",
       "type": "registry:block",
       "title": "React Authentication Domain",
       "description": "Better Auth client, session provider, and protected-route component.",
@@ -47,6 +49,7 @@
     },
     {
       "name": "react-roles",
+      "x-derived-dialect": "derived",
       "type": "registry:block",
       "title": "React Roles Domain",
       "description": "Role models, API calls, query hooks, and a raw role management component.",
@@ -70,6 +73,7 @@
     },
     {
       "name": "react-permissions",
+      "x-derived-dialect": "derived",
       "type": "registry:block",
       "title": "React Permissions Domain",
       "description": "Permission API, cached permission map, capability hook, and UI/route guards.",

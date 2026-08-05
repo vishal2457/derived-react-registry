@@ -2,6 +2,7 @@
   "items": [
     {
       "name": "react-vite-base",
+      "x-derived-dialect": "derived",
       "type": "registry:base",
       "title": "React Vite Base",
       "description": "Raw React and Vite base with typed API access, query state, routing, and safe environment handling.",
