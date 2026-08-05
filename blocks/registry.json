@@ -1,0 +1,94 @@
+{
+  "items": [
+    {
+      "name": "react-crud",
+      "type": "registry:block",
+      "title": "React CRUD Domain",
+      "description": "Generate typed CRUD API functions, TanStack Query hooks, and a raw management component.",
+      "data": {
+        "entityName": "Task",
+        "entityPlural": "Tasks"
+      },
+      "dependencies": [
+        "@tanstack/react-query",
+        "axios",
+        "react",
+        "zod"
+      ],
+      "files": [
+        {
+          "path": "react/crud.tsx.hbs",
+          "target": "src/features/{{kebabCase entityPlural}}/{{kebabCase entityName}}.crud.tsx"
+        }
+      ],
+      "aiInstructions": [
+        "Add the generated management component to a route. Adjust its Zod fields before connecting it to production data."
+      ]
+    },
+    {
+      "name": "react-auth",
+      "type": "registry:block",
+      "title": "React Authentication Domain",
+      "description": "Better Auth client, session provider, and protected-route component.",
+      "dependencies": [
+        "better-auth",
+        "react",
+        "react-router-dom"
+      ],
+      "files": [
+        {
+          "path": "react/auth.tsx",
+          "target": "src/features/auth/auth.tsx"
+        }
+      ],
+      "aiInstructions": [
+        "Wrap the router with AuthProvider and nest private routes under ProtectedRoute. The server must expose Better Auth at /api/auth."
+      ]
+    },
+    {
+      "name": "react-roles",
+      "type": "registry:block",
+      "title": "React Roles Domain",
+      "description": "Role models, API calls, query hooks, and a raw role management component.",
+      "registryDependencies": [
+        "react-auth"
+      ],
+      "dependencies": [
+        "@tanstack/react-query",
+        "react",
+        "zod"
+      ],
+      "files": [
+        {
+          "path": "react/roles.tsx",
+          "target": "src/features/roles/roles.tsx"
+        }
+      ],
+      "aiInstructions": [
+        "Add RolesManager to an authenticated admin route and enforce the same authorization on the server."
+      ]
+    },
+    {
+      "name": "react-permissions",
+      "type": "registry:block",
+      "title": "React Permissions Domain",
+      "description": "Permission API, cached permission map, capability hook, and UI/route guards.",
+      "registryDependencies": [
+        "react-roles"
+      ],
+      "dependencies": [
+        "@tanstack/react-query",
+        "react"
+      ],
+      "files": [
+        {
+          "path": "react/permissions.tsx",
+          "target": "src/features/permissions/permissions.tsx"
+        }
+      ],
+      "aiInstructions": [
+        "Wrap protected UI in PermissionGate for user experience only; keep requirePermission checks on the server."
+      ]
+    }
+  ]
+}

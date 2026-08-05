@@ -1,0 +1,79 @@
+{
+  "items": [
+    {
+      "name": "react-vite-base",
+      "type": "registry:base",
+      "title": "React Vite Base",
+      "description": "Raw React and Vite base with typed API access, query state, routing, and safe environment handling.",
+      "data": {
+        "projectName": "react-app"
+      },
+      "config": {
+        "tsx": true,
+        "rsc": false,
+        "aliases": {
+          "lib": "@/lib",
+          "components": "@/components",
+          "hooks": "@/hooks"
+        }
+      },
+      "files": [
+        {
+          "path": "react/package.json.hbs",
+          "target": "package.json"
+        },
+        {
+          "path": "react/tsconfig.json",
+          "target": "tsconfig.json"
+        },
+        {
+          "path": "react/vite.config.ts",
+          "target": "vite.config.ts"
+        },
+        {
+          "path": "react/index.html",
+          "target": "index.html"
+        },
+        {
+          "path": "react/env.example",
+          "target": ".env.example"
+        },
+        {
+          "path": "react/src/vite-env.d.ts",
+          "target": "src/vite-env.d.ts"
+        },
+        {
+          "path": "react/src/main.tsx",
+          "target": "src/main.tsx"
+        },
+        {
+          "path": "react/src/app.tsx",
+          "target": "src/app.tsx"
+        },
+        {
+          "path": "react/src/index.css",
+          "target": "src/index.css"
+        },
+        {
+          "path": "react/src/lib/env.ts",
+          "target": "src/lib/env.ts"
+        },
+        {
+          "path": "react/src/lib/api/client.ts",
+          "target": "src/lib/api/client.ts"
+        },
+        {
+          "path": "react/src/lib/query-client.ts",
+          "target": "src/lib/query-client.ts"
+        },
+        {
+          "path": "react/src/router/app-router.tsx",
+          "target": "src/router/app-router.tsx"
+        }
+      ],
+      "aiInstructions": [
+        "Copy .env.example to .env and set VITE_API_URL before starting the app."
+      ]
+    }
+  ]
+}

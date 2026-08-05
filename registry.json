@@ -1,0 +1,5 @@
+{
+  "name": "derived-react-registry",
+  "homepage": "https://github.com/vishal2457/derived-react-registry",
+  "include": ["bases/registry.json", "blocks/registry.json"]
+}

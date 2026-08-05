@@ -1,0 +1,10 @@
+node_modules/
+.derived/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*.lock
+.DS_Store
